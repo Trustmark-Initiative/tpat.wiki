@@ -8,8 +8,8 @@ Below is the table of contents for this wiki. Please have a look around. If you 
 
 # Table of Contents
 
-* [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)
-* Installing and Configuring a TPAT
-* The Trust Policy Authoring Process
-* Authoring Trust Policy Content with a TPAT Authoring Template
-* Importing, Publishing, and Managing Trust Policy Content in the TPAT
+1. [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)
+1. [Installing and Configuring a TPAT](Installing-and-Configuring-a-TPAT)
+1. [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
+1. [Authoring Trust Policy Content with a TPAT Authoring Template](Authoring-Trust-Policy-Content-with-a-TPAT-Authoring-Template)
+1. [Importing, Publishing, and Managing Trust Policy Content](Importing,-Publishing,-and-Managing-Trust-Policy-Content)
