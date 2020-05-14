@@ -1,0 +1,15 @@
+# Welcome!
+
+Welcome to the user documentation wiki for the _Trust Policy Authoring Tool (TPAT)_!
+
+TPAT is an open source software tool that supports the _trustmark framework_. It was developed by the Georgia Tech Research Institute (GTRI) under the Trustmark Initiative. Using TPAT, you can develop and publish information sharing trust policies that conform to the _Trustmark Framework Technical Specification_.
+
+Below is the table of contents for this wiki. Please have a look around. If you have any questions, feel free to reach out to us for help at [TBD].
+
+# Table of Contents
+
+* Trustmark Framework Background and Basic Concepts
+* Installing and Configuring a TPAT
+* The Trust Policy Authoring Process
+* Authoring Trust Policy Content with a TPAT Authoring Template
+* Importing, Publishing, and Managing Trust Policy Content in the TPAT
