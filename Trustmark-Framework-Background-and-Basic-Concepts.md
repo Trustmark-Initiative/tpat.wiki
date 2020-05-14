@@ -30,9 +30,9 @@ The trustmark framework includes five key components:
 
 1. _Trustmark Framework Software Tools_ — One of the trustmark framework's core tenets is that standardized, machine-readable artifacts promote automation and scalability of trust management. The trustmark framework therefore depends on a rich suite of software tools to enable automation and scalable use of each major trustmark framework use case. The following software tools are under development:
 
-    1. [_Trust Policy Authoring Tool_ (TPAT)](/Trustmark-Initiative/tpat) — The TPAT is the tool that can be used to develop and publish trustmark definitions (TDs) and trust interoperability profiles (TIPs) that represent an agency’s trust policies for info sharing with its partners.
+    1. [_Trust Policy Authoring Tool_ (TPAT)](/Trustmark-Initiative/tpat) — The TPAT can be used to develop and publish trustmark definitions (TDs) and trust interoperability profiles (TIPs) that represent an agency’s trust policies for info sharing with its partners.
 
-    1. _Trustmark Assessment Tool_ (TAT) — The TAT is the tool that can be used to perform assessments and issue and publish trustmarks based on those assessments.
+    1. _Trustmark Assessment Tool_ (TAT) — The TAT can be used to perform assessments and issue and publish trustmarks based on those assessments.
 
     1. _Trustmark Binding Registry_ (TBR) — The TBR enables published trustmarks to be bound to live systems such as SAML endpoints, so that other systems can perform automated lookups and make automated trust decisions.
 
