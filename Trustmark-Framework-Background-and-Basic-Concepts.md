@@ -32,8 +32,8 @@ The trustmark framework includes five key components:
 
     1. [_Trust Policy Authoring Tool_ (TPAT)](/Trustmark-Initiative/tpat) — The TPAT can be used to develop and publish trustmark definitions (TDs) and trust interoperability profiles (TIPs) that represent an agency’s trust policies for info sharing with its partners.
 
-    1. _Trustmark Assessment Tool_ (TAT) — The TAT can be used to perform assessments and issue and publish trustmarks based on those assessments.
+    1. [_Trustmark Assessment Tool_ (TAT)](/Trustmark-Initiative/tat) — The TAT can be used to perform assessments and issue and publish trustmarks based on those assessments.
 
-    1. _Trustmark Binding Registry_ (TBR) — The TBR enables published trustmarks to be bound to live systems such as SAML endpoints, so that other systems can perform automated lookups and make automated trust decisions.
+    1. [_Trustmark Binding Registry_ (TBR)](/Trustmark-Initiative/tbr) — The TBR enables published trustmarks to be bound to live systems such as SAML endpoints, so that other systems can perform automated lookups and make automated trust decisions.
 
-    1. _Trustmark Relying Party Module_ (TRPM) — The TRPM is the software that actually does those automated lookups and makes those trust decisions about the agencies and systems that have trustmarks.
+    1. [_Trustmark Relying Party Module_ (TRPM)](/Trustmark-Initiative/trpm) — The TRPM is the software that actually does those automated lookups and makes those trust decisions about the agencies and systems that have trustmarks.
