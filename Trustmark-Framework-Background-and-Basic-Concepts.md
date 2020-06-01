@@ -20,7 +20,7 @@ At a high level, the trustmark framework aims to make IS&S and Federated ICAM tr
 
 The trustmark framework includes five key components:
 
-1. _Trustmark Framework Functional Model_ — The figure below [TODO] depicts the trustmark framework functional model, which defines the types of actors and machine-readable artifacts that comprise the framework. These include trustmarks, trustmark definitions (TDs), trust interoperability profiles (TIPs), trustmark defining organizations (TDOs), trustmark providers (TPs), trustmark recipients (TRs), and trustmark relying parties (TRPs). 
+1. _Trustmark Framework Functional Model_ — The figure below depicts the trustmark framework functional model, which defines the types of actors and machine-readable artifacts that comprise the framework. These include trustmarks, trustmark definitions (TDs), trust interoperability profiles (TIPs), trustmark defining organizations (TDOs), trustmark providers (TPs), trustmark recipients (TRs), and trustmark relying parties (TRPs). 
 
 [[/resources/tf-functional-model.png|alt=Trustmark Framework Functional Model|align=center]]
 
