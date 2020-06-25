@@ -1,0 +1,11 @@
+The _Trust Policy Authoring Tool_ (TPAT) is a web-based software tool that you can use to develop and publish trust policies for _Information Sharing & Safeguarding_ (IS&S) and _Federated Identity, Credential, and Access Management_ (Federated ICAM) transactions. You can deploy an instance of the TPAT at a public-facing location, so that your information sharing partners can view and download your published policies. You can also deploy a TPAT for personal, non-public use on a workstation or laptop.
+
+There are two ways to deploy the TPAT software.
+
+*1. Deploying a TPAT the Hard Way*
+
+    You can deploy a TPAT instance directly from the [TPAT source code](https://github.com/Trustmark-Initiative/tpat). This option requires expertise in setting up a Java runtime environment, deploying a web server, and configuring a back-end database. In other words, it can be done, but it is not easy. We do not provide instructions for this option, since there is no "best" way to do it, and we assume that anybody who chooses this option has enough system administration skills to figure out the details and tailor their deployment to their preferences and needs.
+
+*1. Deploying a TPAT the Easy Way*
+
+    A much easier option is to deploy a TPAT using the [TPAT Deployer Tool](https://github.com/Trustmark-Initiative/tpat-deploy). It enables you to deploy a TPAT in just a few steps, using the [Docker](https://www.docker.com/) virtualization platform. We believe this is the best option for most TPAT users. This option is suitable for all deployment use cases, from deployment of a public-facing TPAT by a system administrator in a data center to setting up a private, one-person TPAT on your laptop. Please see the [TPAT Deployer Tool README file](https://github.com/Trustmark-Initiative/tpat-deploy/blob/master/README.md) for more information.
