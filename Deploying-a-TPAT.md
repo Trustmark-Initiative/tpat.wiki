@@ -4,7 +4,7 @@ There are two basic ways to deploy the TPAT software.
 
 ## Deploying a TPAT the Hard Way from Source Code
 
-You can deploy a TPAT instance directly from the [TPAT source code](https://github.com/Trustmark-Initiative/tpat). This option requires expertise in setting up a Java runtime environment, deploying a web server, and configuring a back-end database. In other words, it can be done, but it is not easy. We do not provide instructions for this option, since there is no "best" way to do it, and we assume that anybody who chooses this option has enough system administration skills to figure out the details and tailor their deployment to their preferences and needs.
+You can deploy a TPAT instance directly from the [TPAT source code](https://github.com/Trustmark-Initiative/tpat), but this option requires expertise in setting up a Java runtime environment, deploying a web server, and configuring a back-end database. In other words, it can be done, but it is not easy. We do not provide instructions for this option, since there is no "best" way to do it, and we assume that anybody who chooses this option has enough system administration skills to figure out the details and tailor their deployment to their preferences and needs.
 
 ## Deploying a TPAT the Easy Way Using Docker
 
