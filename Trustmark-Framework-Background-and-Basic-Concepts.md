@@ -1,6 +1,6 @@
 GTRI began developing the _trustmark framework_ in 2013 under an NSTIC pilot grant from the [National Institute for Standards and Technology (NIST)](https://www.nist.gov/). In the years since then, we have made substantial progress in developing the framework and conducting demonstrations and pilot projects with it. This page describes the basic motivation for the trustmark framework and also introduces its basic concepts.
 
-# Motivation for the Trustmark Framework
+### Motivation for the Trustmark Framework
 
 _Information Sharing & Safeguarding (IS&S)_ is widely recognized as a fundamental need of the public safety (PS) community. The community’s IS&S requirements are substantial and increasing, as the community works to respond effectively to a wide range of challenging, multi-agency events: opioid overdoses, school shooting incidents, large-scale natural disasters, etc. _Federated Identity, Credential, and Access Management (Federated ICAM)_ is widely recognized as a critical capability that can help to enable PS IS&S across agency and jurisdictional boundaries, down to the level of sharing information with individual users in accordance with appropriate access control rules.
 
@@ -14,7 +14,7 @@ Before sensitive information can flow from one PS agency to another, and down to
 
 Managing these trust relationships rigorously and efficiently is a daunting challenge for PS agencies. The trustmark framework enables agencies to take a structured approach to trust management from a unified perspective across all of their IS&S use cases and all their information sharing partners. In the absence of such a structured framework, agencies would tend to adopt _ad hoc_ trust management strategies, which are inherently tactical (i.e., non-strategic), non-reusable, brittle (i.e., non-agile), and expensive to maintain at scale.
 
-# Trustmark Framework Basic Concepts
+### Trustmark Framework Basic Concepts
 
 At a high level, the trustmark framework aims to make IS&S and Federated ICAM trust criteria _transparent_ and _explicit_, so that all parties to a trusted information sharing transaction can understand exactly what criteria must be satisfied for trust and interoperability to exist, as well as what assessment steps must be completed — through either a self-assessment process or a more rigorous third-party assessment — to demonstrate satisfaction of those requirements. The framework also embraces and encourages _componentization_ and _modularity_ around trust requirements, to promote _reusability_ of assessment results and therefore reduce costs. Finally, the trustmark framework leverages _machine-readability_ of artifacts to promote automation and scalability.
 
