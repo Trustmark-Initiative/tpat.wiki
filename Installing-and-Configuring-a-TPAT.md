@@ -2,7 +2,7 @@ The _Trust Policy Authoring Tool_ (TPAT) is a web-based software tool that you c
 
 This page provides step-by-step guidance for installing and configuring an instance of the TPAT software.
 
-Note: We cover how to install and configure the TPAT from a docker image. You can also install it directly from the source code, but these instructions do not yet cover that option.
+Note: We cover how to install and configure the TPAT from a docker image. You can also install it directly from the [source code](https://github.com/Trustmark-Initiative/tpat), but these instructions do not yet cover that option.
 
 1. Obtain the necessary server or virtual/cloud infrastructure for running a TPAT.
 
