@@ -40,4 +40,6 @@ The trustmark framework includes five key components:
 
     1. [_Trustmark Relying Party Tool_ (TRPT)](/Trustmark-Initiative/trpt) — The TRPT is the software that actually does those automated lookups and makes those trust decisions about the agencies and systems that have trustmarks.
 
-Previous Page: [Home](Home) Next Page: [Deploying a TPAT](Deploying-a-TPAT)
+***
+
+Previous Page: [Home](Home) | Next Page: [Deploying a TPAT](Deploying-a-TPAT)
