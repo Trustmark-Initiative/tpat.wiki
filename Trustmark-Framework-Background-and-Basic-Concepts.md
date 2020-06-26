@@ -39,3 +39,5 @@ The trustmark framework includes five key components:
     1. [_Trustmark Binding Registry_ (TBR)](/Trustmark-Initiative/tbr) — The TBR enables published trustmarks to be bound to live systems such as SAML endpoints, so that other systems can perform automated lookups and make automated trust decisions.
 
     1. [_Trustmark Relying Party Tool_ (TRPT)](/Trustmark-Initiative/trpt) — The TRPT is the software that actually does those automated lookups and makes those trust decisions about the agencies and systems that have trustmarks.
+
+Previous Page: [Home](Home) Next Page: [Deploying a TPAT](Deploying-a-TPAT)
