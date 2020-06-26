@@ -1,5 +1,7 @@
 > This page is part of the [TPAT User Guide](https://github.com/Trustmark-Initiative/tpat/wiki).
 
+***
+
 The _Trust Policy Authoring Tool_ (TPAT) is a web-based software tool that you can use to develop and publish trust policies for _Information Sharing & Safeguarding_ (IS&S) and _Federated Identity, Credential, and Access Management_ (Federated ICAM) transactions. You can deploy an instance of the TPAT at a public-facing location, so that your information sharing partners can view and download your published policies. You can also deploy a TPAT for personal, non-public use on a workstation or laptop.
 
 There are two basic ways to deploy the TPAT software.
