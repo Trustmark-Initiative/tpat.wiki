@@ -11,3 +11,5 @@ Below is the table of contents for this wiki. Please have a look around. If you 
 1. [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
 1. [Authoring Trust Policy Content with a TPAT Authoring Template](Authoring-Trust-Policy-Content-with-a-TPAT-Authoring-Template)
 1. [Importing, Publishing, and Managing Trust Policy Content](Importing,-Publishing,-and-Managing-Trust-Policy-Content)
+
+***
