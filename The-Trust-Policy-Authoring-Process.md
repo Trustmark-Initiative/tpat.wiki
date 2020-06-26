@@ -28,7 +28,7 @@ Now that you have a better idea of how the TPAT fits into the trust policy autho
 
 If you want to develop an information sharing trust policy and publish it using the trustmark framework, you need to follow these basic steps.
 
-### Step 1: Define the Use Cases
+### Step 1: Identify the Use Cases
 
 What information sharing use cases must your trust policy cover? For example, in the public safety community, you may need to support use cases such as the following:
 
