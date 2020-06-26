@@ -42,4 +42,4 @@ The trustmark framework includes five key components:
 
 ***
 
-Previous: [Home](Home) | Next: [Deploying a TPAT](Deploying-a-TPAT)
+Previous: [Welcome](Welcome) | Next: [Deploying a TPAT](Deploying-a-TPAT)
