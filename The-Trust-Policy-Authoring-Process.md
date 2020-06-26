@@ -56,7 +56,7 @@ As you build the list of policy requirements for each use case, it is important 
 
 - U.S. government agencies typically must implement security controls based on [NIST Special Publication 800-53](https://nvd.nist.gov/800-53).
 - Organizations in the U.S. that maintain or share criminal justice information (CJI) must comply with the [FBI Criminal Justice Information Services (CJIS) Security Policy](https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center).
-- Organizations in the U.S. that deal with _personal health information_ are subject to the [HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html) and the [HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html).
+- Organizations in the U.S. that deal with _personal health information (PHI)_ are subject to the [HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html) and the [HIPAA Privacy Rule](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html).
 
 ### Step 3: Begin to Identify Existing Policy Components for Reuse
 
