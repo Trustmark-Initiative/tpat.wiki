@@ -16,7 +16,7 @@ When you develop a software application, you write _source code_. When your code
 
 A software developer typically compiles the source code of an application many times during the development process, testing and improving the quality of the code in an iterative fashion. A compiler plays a critical role in the software development process, but _there are many things that a compiler cannot do_ for a software developer. For example, a compiler cannot tell the developer how an application should behave, or what features it should have. A compiler also cannot detect many types of semantic errors in an application. These creative tasks are beyond the scope of a compiler. They constitute the _art_ of software development.
 
-When you develop an information sharing trust policy, the TPAT plays a role similar to that of a compiler. You can express your policy using a "source code" format that the TPAT understands. The TPAT can check your policy for syntax errors, and if no errors are found, it can generate artifacts that represent your policy in a standard machine-readable format. But it cannot _design_ the policy for you. That's your job! 🙂
+When you develop an information sharing trust policy, the TPAT plays a role similar to that of a compiler. You can express your policy using a "source code" format that the TPAT understands. The TPAT can check your policy for syntax errors, and if no errors are found, it can generate artifacts that represent your policy in a standard machine-readable format. But it cannot _design_ or _develop_ the policy for you. That's your job! 🙂
 
 ### TPAT as a Web Server for Trust Policies
 
