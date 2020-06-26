@@ -1,6 +1,8 @@
 > This page is part of the [TPAT User Guide](https://github.com/Trustmark-Initiative/tpat/wiki).
 
-GTRI began developing the _trustmark framework_ in 2013 under an NSTIC pilot grant from the [National Institute for Standards and Technology (NIST)](https://www.nist.gov/). In the years since then, we have made substantial progress in developing the framework and conducting demonstrations and pilot projects with it. This page describes the basic motivation for the trustmark framework and also introduces its basic concepts.
+***
+
+The [_Georgia Tech Research Institute (GTRI)_](https://gtri.gatech.edu/) began developing the _trustmark framework_ in 2013 under an NSTIC pilot grant from the [National Institute for Standards and Technology (NIST)](https://www.nist.gov/). In the years since then, we have made substantial progress in developing the framework and conducting demonstrations and pilot projects with it. This page describes the basic motivation for the trustmark framework and also introduces its basic concepts.
 
 ### Motivation for the Trustmark Framework
 
