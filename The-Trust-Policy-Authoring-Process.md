@@ -6,7 +6,7 @@ The [_Trust Policy Authoring Tool_](https://github.com/Trustmark-Initiative/tpat
 
 ## Useful Analogies: TPAT as a Trust Policy Compiler and Web Server
 
-Before we discuss the process of authoring a trust policy, let's discuss what role the TPAT plays in the process using some simple analogies that you probably understand. You can think of the TPAT as playing two roles in the trust policy authoring process: it is a [compiler](https://en.wikipedia.org/wiki/Compiler) and a [web server](https://en.wikipedia.org/wiki/Web_server) for information sharing trust policies.
+Before we discuss the process of authoring a trust policy, let's discuss what role the TPAT plays in the process using some simple analogies to concepts that you already know. You can think of the TPAT as playing two roles in the trust policy authoring process: it is a [compiler](https://en.wikipedia.org/wiki/Compiler) and a [web server](https://en.wikipedia.org/wiki/Web_server) for information sharing trust policies.
 
 ### TPAT as a Compiler for Trust Policies
 
