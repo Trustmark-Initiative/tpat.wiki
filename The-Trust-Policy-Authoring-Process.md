@@ -4,13 +4,21 @@
 
 The [_Trust Policy Authoring Tool_](https://github.com/Trustmark-Initiative/tpat) (TPAT) is an open source software tool for developing, publishing, and managing information sharing _trust policy_ requirements using the _trustmark framework_. If you are the author of an information sharing trust policy, the TPAT can handle the tedious task of turning your trust policy content into _trustmark definitions (TDs)_ and _trust interoperability profiles (TIPs)_ that conform to the [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/). This page provides a high-level overview of the process that you will follow when authoring an information sharing trust policy.
 
-> **A Useful Analogy: TPAT as a "Compiler" for Trust Policies**
->
-> By analogy, you can think of the TPAT as a [compiler](https://en.wikipedia.org/wiki/Compiler) for information sharing trust policies. When you develop a software application, you write _source code_. When your code is ready to be compiled, the compiler will process it, checking it for syntax errors and other problems. If no errors are found, the compiler will generate an executable program that you can run on your computer. In many cases, the compiler will also link your program to existing libraries that perform various functions. The executable object is _machine-readable_, i.e., it conforms to a _data standard_ that allows it to be processed and interpreted reliably on a specific computer archiecture or within a specific runtime environment.
->
-> A software developer typically compiles the source code of an application many times during the development process, testing and improving the quality of the code in an iterative fashion. A compiler plays a critical role in the software development process, but _there are many things that a compiler cannot do_ for a software developer. For example, a compiler cannot tell the developer how an application should behave, or what features it should have. A compiler also cannot detect many types of semantic errors in an application. These creative tasks are beyond the scope of a compiler. They constitute the _art_ of software development.
->
-> When you develop an information sharing trust policy, the TPAT plays a role similar to that of a compiler. You can express your policy using a "source code" format that the TPAT understands. The TPAT can check your policy for syntax errors, and if no errors are found, it can generate artifacts that represent your policy in a standard machine-readable format. But it cannot _design_ the policy for you. That's your job! 🙂
+## A Useful Analogy: TPAT as a "Compiler" and "Web Server" for Trust Policies
+
+Before we discuss the process of authoring a trust policy, let's discuss what role the TPAT plays in the process using the following analogy. You can think of the TPAT as playing two roles in the trust policy authoring process: it is a [compiler](https://en.wikipedia.org/wiki/Compiler) and a [web server](https://en.wikipedia.org/wiki/Web_server) for information sharing trust policies.
+
+### TPAT as a Compiler for Trust Policies
+
+When you develop a software application, you write _source code_. When your code is ready to be compiled, the compiler will process it, checking it for syntax errors and other problems. If no errors are found, the compiler will generate an executable program that you can run on your computer. In many cases, the compiler will also link your program to existing libraries that perform various functions. The executable object is _machine-readable_, i.e., it conforms to a _data standard_ that allows it to be processed and interpreted reliably on a specific computer archiecture or within a specific runtime environment.
+
+A software developer typically compiles the source code of an application many times during the development process, testing and improving the quality of the code in an iterative fashion. A compiler plays a critical role in the software development process, but _there are many things that a compiler cannot do_ for a software developer. For example, a compiler cannot tell the developer how an application should behave, or what features it should have. A compiler also cannot detect many types of semantic errors in an application. These creative tasks are beyond the scope of a compiler. They constitute the _art_ of software development.
+
+When you develop an information sharing trust policy, the TPAT plays a role similar to that of a compiler. You can express your policy using a "source code" format that the TPAT understands. The TPAT can check your policy for syntax errors, and if no errors are found, it can generate artifacts that represent your policy in a standard machine-readable format. But it cannot _design_ the policy for you. That's your job! 🙂
+
+### TPAT as a Web Server for Trust Policies
+
+When your trust policy is complete, you will need to make it available online so that people and software tools can see it, read it, download it, and use it. The TPAT makes this easy to do by giving you the ability to "publish" your policy quickly and easily using its built-in web server. As long as your TPAT is [deployed](Deploying-a-TPAT) at a public-facing URL, others will be able to access it and view your policy.
 
 ## The Trust Policy Authoring Process: a High-Level Overview
 
