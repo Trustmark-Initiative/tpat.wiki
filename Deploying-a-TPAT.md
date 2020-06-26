@@ -12,4 +12,4 @@ A much easier option is to deploy a TPAT using the [TPAT Deployer](https://githu
 
 ***
 
-Previous Page: [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts) | Next Page: [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
+Previous: [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts) | Next: [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
