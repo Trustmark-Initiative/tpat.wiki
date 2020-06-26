@@ -24,6 +24,8 @@ After your trust policy has been compiled into the trustmark framework's standar
 
 ## The Trust Policy Authoring Process: a High-Level Overview
 
+Now that you have a better idea of how the TPAT fits into the trust policy authoring process, let's discuss this process.
+
 If you want to develop an information sharing trust policy and publish it using the trustmark framework, you need to follow these basic steps.
 
 ### Step 1: Define the Use Cases
