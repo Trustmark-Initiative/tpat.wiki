@@ -4,9 +4,9 @@
 
 The [_Trust Policy Authoring Tool_](https://github.com/Trustmark-Initiative/tpat) (TPAT) is an open source software tool for developing, publishing, and managing information sharing _trust policy_ requirements using the _trustmark framework_. If you are the author of an information sharing trust policy, the TPAT can handle the tedious task of turning your trust policy content into _trustmark definitions (TDs)_ and _trust interoperability profiles (TIPs)_ that conform to the [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/). This page provides a high-level overview of the process that you will follow when authoring an information sharing trust policy.
 
-## A Useful Analogy: TPAT as a Trust Policy Compiler and Web Server
+## Useful Analogies: TPAT as a Trust Policy Compiler and Web Server
 
-Before we discuss the process of authoring a trust policy, let's discuss what role the TPAT plays in the process using the following analogy. You can think of the TPAT as playing two roles in the trust policy authoring process: it is a [compiler](https://en.wikipedia.org/wiki/Compiler) and a [web server](https://en.wikipedia.org/wiki/Web_server) for information sharing trust policies.
+Before we discuss the process of authoring a trust policy, let's discuss what role the TPAT plays in the process using some simple analogies that you probably understand. You can think of the TPAT as playing two roles in the trust policy authoring process: it is a [compiler](https://en.wikipedia.org/wiki/Compiler) and a [web server](https://en.wikipedia.org/wiki/Web_server) for information sharing trust policies.
 
 ### TPAT as a Compiler for Trust Policies
 
