@@ -4,7 +4,7 @@ TPAT is an open source software tool that supports the _trustmark framework_. It
 
 Below is the table of contents for this wiki. Please have a look around. If you have any questions, feel free to reach out to us for help at [help@trustmarkinitiative.org](mailto:help@trustmarkinitiative.org).
 
-# Table of Contents
+### Table of Contents
 
 1. [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)
 1. [Deploying a TPAT](Deploying-a-TPAT)
