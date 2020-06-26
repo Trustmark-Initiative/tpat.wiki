@@ -30,7 +30,7 @@ If you want to develop an information sharing trust policy and publish it using 
 
 ### Step 1: Define the Use Cases
 
-What information sharing use cases must your trust policy cover? For example, in the public safety (PS) community, you may need to support use cases such as the following:
+What information sharing use cases must your trust policy cover? For example, in the public safety community, you may need to support use cases such as the following:
 
 - _Access to Criminal Justice Records on ``Named System`` by a Sworn Law Enforcement Officer from an Agency in ``Named State``_
 - _Access to ``Named Chat Channel`` on ``Named Chat Application`` by a First Responder_
