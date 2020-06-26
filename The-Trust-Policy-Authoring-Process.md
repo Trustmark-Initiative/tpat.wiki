@@ -38,8 +38,8 @@ What information sharing use cases must your trust policy cover? For example, in
 
 > **TIP**: When identifying information sharing use cases for your organization, consider two basic use case categories:
 >
-> - Use cases in which your organization's systems or personnel will access systems and information provided by a partner organization
-> - Use cases in which a partner organization's systems or personnel will access systems and information provided by your organization
+> - Use cases in which your systems or personnel will access systems and information provided by a partner
+> - Use cases in which a partner's systems or personnel will access systems and information provided by you
 
 ### Step 2: Identify the Policy Requirements and Sources for Each Use Case
 
