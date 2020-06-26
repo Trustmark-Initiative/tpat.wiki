@@ -20,7 +20,7 @@ When you develop an information sharing trust policy, the TPAT plays a role simi
 
 ### TPAT as a Web Server for Trust Policies
 
-When your trust policy is complete, you will need to make it available online so that people and software tools can see it, read it, download it, and use it. The TPAT makes this easy to do by giving you the ability to "publish" your policy quickly and easily using its built-in web server. As long as your TPAT is [deployed](Deploying-a-TPAT) at a public-facing URL, others will be able to access it and view your policy.
+After your trust policy has been compiled into the trustmark framework's standard format, you will need to make it available online so that people and software tools can see it, read it, download it, and use it. The TPAT makes this easy to do by giving you the ability to "publish" your policy quickly and easily using its built-in web server. As long as your TPAT is [deployed](Deploying-a-TPAT) at a public-facing URL, others will be able to access it and view your policy.
 
 ## The Trust Policy Authoring Process: a High-Level Overview
 
