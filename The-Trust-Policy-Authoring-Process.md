@@ -67,8 +67,6 @@ For now, you should become familiar with existing trustmark framework trust poli
 - [_Trustmark Initiative Policy Content Library_](https://artifacts.trustmarkinitiative.org/lib/) – This is the most comprehensive library of trustmark framework trust policy content available today. It contains thousands of TDs and TIPs, and it includes requirements from a large number of well-known trust policy sources. For a complete list of policy sources that are represented in this library, please see [this page](https://trustmarkinitiative.org/policy-and-technical-sources/).
 - [_SAFECOM/NCSWIC Library of Public Safety ICAM Policy Artifacts_](https://safecom.gtri.gatech.edu/artifacts/) – This library contains TDs and TIPs developed jointly by the [SAFECOM](https://www.cisa.gov/safecom) and [NCSWIC](https://www.cisa.gov/safecom/NCSWIC) communities for the benefit of the public safety community. It contains recommended trust policy profiles for various public safety information sharing use cases.
 
-> **TIP**: Each URL in the above list points to an instance of the TPAT software.
-
 ### Step 4: Develop Your Trust Policy Using a TPAT Authoring Template
 
 If you have completed all of the prior steps on this page, then you are ready to begin writing your policy in the "source code" format that the TPAT can understand and process. That topic is covered on the next page of this user guide. Use the link below when you are ready to go there.
