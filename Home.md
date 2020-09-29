@@ -1,4 +1,4 @@
-### Trust Policy Authoring Tool User Guide – Table of Contents
+### Trust Policy Authoring Tool (TPAT) User Guide – Table of Contents
 
 1. [Welcome](Welcome)
 1. [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)
