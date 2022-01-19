@@ -2,11 +2,9 @@
 
 ***
 
-> **NOTE**: This page is under active development. You probably will not find it very useful yet. 🙂
+> **NOTE**: This page is under active development. You probably will not find it very useful yet. For now, please refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx), which should provide sufficient technical detail to help you develop TDs and TIPs.
 
 ## The TPAT Authoring Template
-
-[TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx)
 
 A _TPAT Authoring Template_ is an Excel spreadsheet that has a predefined structure with specific named tabs and specific named columns within those tabs.
 
