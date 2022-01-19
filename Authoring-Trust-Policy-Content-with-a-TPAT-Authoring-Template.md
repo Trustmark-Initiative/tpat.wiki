@@ -6,6 +6,8 @@
 
 ## The TPAT Authoring Template
 
+[TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx)
+
 A _TPAT Authoring Template_ is an Excel spreadsheet that has a predefined structure with specific named tabs and specific named columns within those tabs.
 
 Here is a basic authoring template [TODO], and here is a sample policy source file that was created with the template [TODO].
