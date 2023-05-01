@@ -28,7 +28,7 @@ The trustmark framework includes five key components:
 
 [[/resources/tf-functional-model.png|alt=Trustmark Framework Functional Model|align=center]]
 
-1. [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/) — The TFTS is a normative document that formally defines the trustmark framework, including technical artifact structures and rules for encoding those artifacts. The TFTS provides a foundation for wide-scale implementation of the framework.
+2. [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/) — The TFTS is a normative document that formally defines the trustmark framework, including technical artifact structures and rules for encoding those artifacts. The TFTS provides a foundation for wide-scale implementation of the framework.
 
 1. [_Library of Trustmark Framework Policy Artifacts_](https://artifacts.trustmarkinitiative.org/) — There exists a large and growing library of trustmark framework artifacts that faithfully represent many prominent policies and technical standards with direct applicability to the PS community’s Federated ICAM and IS&S trust management challenges. Prominent PS policies and standards that are already represented as trustmark framework artifacts include [NIST Special Publication 800-53 r4](https://csrc.nist.gov/publications/detail/sp/800-53/rev-4/final), [NIST Special Publication 800-63](https://www.nist.gov/itl/tig/projects/special-publication-800-63), the [FBI Criminal Justice Information Services (CJIS) Security Policy](https://www.fbi.gov/services/cjis/cjis-security-policy-resource-center), and others.
 
