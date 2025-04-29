@@ -2,113 +2,99 @@
 
 ***
 
-> **NOTE**: This page is under active development. You probably will not find it very useful yet. For now, please refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx), which should provide sufficient technical detail to help you develop TDs and TIPs.
+# Authoring Trust Policy Content with a TPAT Authoring Template
 
-## The TPAT Authoring Template
+This page provides detailed guidance on authoring machine-readable trust policy artifacts in the form of Trustmark Definitions (TDs) and Trust Interoperability Profiles (TIPs) using a TPAT Authoring Template, which is an Excel workbook that has a predefined structure with specific named tabs and specific named columns within those tabs, designed to be parsable by a Trust Policy Authoring Tool (TPAT). Refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx) for additional guidance as you read through this page.
 
-A _TPAT Authoring Template_ is an Excel spreadsheet that has a predefined structure with specific named tabs and specific named columns within those tabs.
+---
 
-Here is a basic authoring template [TODO], and here is a sample policy source file that was created with the template [TODO].
+## Authoring Trustmark Definitions (TDs)
 
-As we discussed previously, you can think of the policy source file as the source code for your TDs and TIPs, and think of the TPAT as the compiler that creates TDs and TIPs from your source code.
+A TPAT allows you to upload one or more Excel workbooks with source data for your TDs and other information. It then parses the source data, checks the data for syntactic and semantic errors, and imports the data if no errors were found.
 
-### The _TDs_ Tab
+When authoring TDs, keep the following requirements and guidelines in mind:
 
-- [TODO]
+1. During the parsing stage, the TPAT looks for a tab in your Excel workbook named `TDs` to find any TDs that you want to publish. Note that the TPAT also looks for tabs named `TIPs` and `Terms`. All tabs with names other than `TDs`, `TIPs`, and `Terms` are ignored by the TPAT during parsing, so you can add additional tabs to capture miscellaneous authoring notes or other related information if necessary.
 
-### The _TIPs_ Tab
+2. Within the `TDs` tab, the TPAT looks for specific column headers in Row 1, and it extracts and parses information from those columns to produce the TDs and populate each specific field of each TD. For each TD, some columns are mandatory, and others are optional. See the list of column names below for more information about this.
 
-- [TODO]
+3. In general, the TPAT assumes that each row of the `TDs` tab (not including Row 1) contains source data for one TD. In some cases, it may be necessary to use multiple rows of the tab to define a TD. This will happen if you want to create a TD with more than one conformance criterion and/or more than one assessment step. When creating a multi-row TD, leave all cells blank in each row below the first row for the TD, except for the cells that contain the additional conformance criteria and/or assessment steps you want to define for the TD.
 
-### The _Terms_ Tab
+4.  If you leave a row completely blank, the TPAT will skip over it during processing. This can be helpful if you want to organize your TD source content into logical groupings. In addition, any Excel-supported formatting that you add to the cells in the `TDs` tab (e.g., cell background color, cell text color, cell text formatting, cell borders, etc.) will be ignored by the TPAT during processing; the TPAT will only process the actual text content of the cells, not the Excel formatting of the cells. You may find this feature useful, as it affords you many ways in which to organize and highlight various aspects of your TD source content during the authoring process.
 
-- [TODO]
+5. Some columns in your TDs tab must contain structured content. That means when a TPAT parses cells in that column, it looks for a specific texual structure and interprets the data according to that structure.
 
-### The _Keywords_ Tab (?)
+6. In some columns, your content may include basic HTML tags to support readability of a TD when it is displayed in the TPAT and other trustmark framework software tools. Supported HTML tags include `<a>` (anchor/link), `<ul>` (unordered list), `<ol>` (ordered list), `<li>` (list item), `<emph>` (emphasis), `<strong>` (strong importance), `<b>` (bold text), `<i>` (italicized text), and `<u>` (underlined text).
 
-- [TODO]
+### Required Columns for a TD
 
-### The _Sources_ Tab (?)
+The following columns are required within the `TDs` tab in your Excel workbook.
 
-- [TODO]
+- `TD Name`: Contains the name of the TD.
+- `TD Version`: Contains the version of the TD.
+- `TD Description`: Contains a description of the TD.
+- `Criterion Name`: Contains the name of a conformance criterion.
+- `Criterion Desc`: Contains the description of a conformance criterion.
+- `Step Name`: Contains the name of an assessment step.
+- `Step Desc`: Contains the description of an assessment step.
 
-## Benefits of Excel Files as the TPAT Policy Source Format
+For a complete list of all supported columns in the `TDs` tab, as well as much more detailed TD authoring guidance and examples, refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx) and look at the `TDs Help` tab and the `TDs` tab.
 
-[TODO]
+---
 
-1. We gain all the features of Excel for policy authoring.
-1. Policy source files are easy to pass around among co-authors via email or other file sharing methods.
-1. Other benefits? [TODO]
+## Authoring Trust Interoperability Profiles (TIPs)
 
-## How to Author a Trustmark Definition
+A TPAT allows you to upload one or more Excel workbooks with source data for your TIPs and other information. It then parses the source data, checks the data for syntactic and semantic errors, and imports the data if no errors were found. Note that you can include TIPs and TDs in the same Excel workbook.
 
-- [TODO]
+When authoring TIPs, keep the following requirements and guidelines in mind:
 
-### The Basic Structure of a TD
+1. During the parsing stage, the TPAT looks for a tab in your Excel workbook named `TIPs` to find any TIPs that you want to publish. Note that the TPAT also looks for tab named `TDs` and `Terms`. All tab with names other than `TDs`, `TIPs`, and `Terms` are ignored by the TPAT during parsing, so you can add additional tabs to capture miscellaneous authoring notes or other related information if necessary.
 
-- [TODO]
+2. Within the `TIPs` tab, the TPAT looks for specific column headers in Row 1, and it extracts and parses information from those columns to produce the TIPs and populate each specific field of each TIP. For each TIP, some columns are mandatory, and others are optional. See the list of column names below for more information about this.
 
-### Required TD Fields
+3. The TPAT assumes that each row of the `TIPs` tab (not including Row 1) contains source data for one TIP. However, if you leave a row completely blank, the TPAT will skip over it during processing. This can be helpful if you want to organize your TIP source content into logical groupings. In addition, any Excel-supporeted formatting that you add to the cells in the `TIPs` tab (e.g., cell background color, cell text color, cell text formatting, cell borders, etc.) will be ignored by the TPAT during processing; the TPAT will only process the actual text content of the cells, not the Excel formatting of the cells. You may find this feature useful, as it affords you many ways in which to organize and highlight various aspects of your TIP source content during the authoring process.
 
-- [TODO]
-- [TODO]
-- [TODO]
+4. Some columns in your TIPs tab must contain structured content. That means when a TPAT parses cells in that column, it looks for a specific texual structure and interprets the data according to that structure.
 
-### Optional TD Fields
+5. In some columns, your content may include basic HTML tags to support readability of a TIP when it is displayed in the TPAT and other trustmark framework software tools. Supported HTML tags include `<a>` (anchor/link), `<ul>` (unordered list), `<ol>` (ordered list), `<li>` (list item), `<emph>` (emphasis), `<strong>` (strong importance), `<b>` (bold text), `<i>` (italicized text), and `<u>` (underlined text).
 
-- [TODO]
-- [TODO]
-- [TODO]
+### Required Columns for a TIP
 
-### Setting TD Defaults in the TPAT
+The following columns are required within the `TIPs` tab in your Excel workbook.
 
-- [TODO]
+- `TIP Name`: Contains the name of the TIP.
+- `TIP Version`: Contains the version of the TIP.
+- `TIP Description`: Contains a description of the TIP.
+- `Trust Expression`: Contains a Boolean expression that can be used to compute whether an entity satisfies this TIP based on its possession of specific trustmarks issued under referenced trustmark definitions (TDs) and/or based on its satisfaction of other TIPs that are referenced by this TIP.
 
-## How to Author a Trust Interoperability Profile
+For a complete list of all supported columns in the `TIPs` tab, as well as much more detailed TIP authoring guidance and examples, refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx) and look at the `TIPs Help` tab and the `TIPs` tab.
 
-### Required TIP Fields
+---
 
-- [TODO]
-- [TODO]
-- [TODO]
+## Authoring Terms
 
-### Optional TIP Fields
+The `Terms` tab provides basic reference information for authors of terms that will be included in trustmark definitions (TDs) and/or trust interoperability profiles (TIPs). You can include terms in TDs and/or TIPs by including their term names in the `Terms Include` column or by excluding thee term names from the `Terms Exclude` column on the `TDs` and `TIPs` tabs. See the `TDs Help` and `TIPs Help` tabs for more information.
 
-- [TODO]
-- [TODO]
-- [TODO]
+When authoring terms, keep the following requirements and guidelines in mind:
 
-### Setting TIP Defaults in the TPAT
+1. During the parsing stage, a TPAT looks for a tab in your Excel workbook named `Terms` to find any terms that you want to publish. Note that the TPAT also looks for tabs named `TDs` and `TIPs`. All tabs with names other than `TDs`, `TIPs`, and `Terms` are ignored by the TPAT during parsing, so you can add additional tabs to capture miscellaneous authoring notes or other related information if necessary.
 
-- [TODO]
+2. Within the `Terms` tab, the TPAT looks for specific column headers in Row 1, and it extracts and parses information from those columns to produce the TIPs and populate each specific field of each TIP. For each TIP, some columns are mandatory, and others are optional. See the list of column names below for more information about this.
 
-## Authoring Multiple Artifacts in One Policy Source File
+3. The TPAT assumes that each row of the `Terms` tab (not including Row 1) contains source data for one term.
 
-Generally, it's one line per artifact, except when you have…
+4. Some columns in your `Terms` tab must contain structured content. That means when a TPAT parses cells in that column, it looks for a specific texual structure and interprets the data according to that structure.
 
-- …multiple conformance criteria (TODO: explain it)
-- …multiple assessment steps for a conformance criterion (TODO: explain it)
-- …multiple evidence requirements for an assessment step (TODO: explain it)
+5. In some columns, your content may include basic HTML tags to support readability of a TIP when it is displayed in the TPAT and other trustmark framework software tools. Supported HTML tags include `<a>` (anchor/link), `<ul>` (unordered list), `<ol>` (ordered list), `<li>` (list item), `<emph>` (emphasis), `<strong>` (strong importance), `<b>` (bold text), `<i>` (italicized text), and `<u>` (underlined text).
 
-## Exploiting the Power of Excel in the Authoring Process
+### Required Columns
 
-When the TPAT processes a source file, it ignores all tabs other than [fill in details], and it within those tabs, it ignores all columns other than [fill in details].
+The following columns are required within the `Terms` tab in your Excel workbook.
 
-Your policy source files can therefore include any other info you may want to include for the purpose of managing your authoring process.
+- `Term Name`: Contains the name of the term.
+- `Term Definition`: Contains the definition of the term.
 
-One caveat: within the columns that the TPAT recognizes, your values MUST be explicit; they can NOT be formula-based. The TPAT reads the literal content of each cell in the Excel file. It does NOT compute the value of each cell based on formulas in the cell.
-
-## Recommendations and Best Practices for Writing TDs and TIPs
-
-TODO: Cover the "soft" guidelines and heuristics for how to do it "well".
-
-## Links to TPAT Authoring Templates
-
-TODO: Make more templates, post them online, and link to them with descriptions
-
-## Links to Sample TPAT Policy Sources
-
-TODO: Post some samples online and link to them with descriptions.
+For a complete list of all supported columns in the `Terms` tab, as well as much more detailed term authoring guidance and examples, refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx) and look at the `Terms Help` tab and the `Terms` tab.
 
 ***
 
