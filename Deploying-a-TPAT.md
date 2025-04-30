@@ -55,5 +55,4 @@ Once your TPAT instance is running, proceed to the next page to learn more about
 
 ***
 
-Previous: [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts)  
-Next: [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
+Previous: [Trustmark Framework Background and Basic Concepts](Trustmark-Framework-Background-and-Basic-Concepts) | Next: [The Trust Policy Authoring Process](The-Trust-Policy-Authoring-Process)
