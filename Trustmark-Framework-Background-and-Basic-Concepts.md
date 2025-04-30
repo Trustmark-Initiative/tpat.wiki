@@ -18,6 +18,24 @@ Before sensitive information can flow from one PS agency to another, and down to
 
 Managing these trust relationships rigorously and efficiently is a daunting challenge for PS agencies. The trustmark framework enables agencies to take a structured approach to trust management from a unified perspective across all of their IS&S use cases and all their information sharing partners. In the absence of such a structured framework, agencies would tend to adopt _ad hoc_ trust management strategies, which are inherently tactical (i.e., non-strategic), non-reusable, brittle (i.e., non-agile), and expensive to maintain at scale.
 
+### Broader Applicability in Modern Digital Trust Ecosystems
+
+Although the trustmark framework originated as a response to trust and interoperability challenges in the public safety sector, it has since evolved into a general-purpose framework for managing trust in digital systems. The framework is designed to be domain-agnostic, scalable, and flexible — making it suitable for a wide range of use cases that extend far beyond its initial roots.
+
+In today’s interconnected landscape, many digital ecosystems rely on the ability to establish, validate, and maintain trust relationships between independent organizations. These ecosystems often involve distributed services, federated identity providers, data-sharing agreements, cloud environments, and a wide array of policies governing cybersecurity, privacy, and operational behavior. The trustmark framework provides a structured approach for expressing these trust and interoperability requirements, asserting conformance, and verifying compliance in a consistent and machine-readable format.
+
+The framework is particularly well suited for environments that require:
+
+- **Federated identity and attribute assurance**, where multiple identity providers must coordinate policy enforcement and assurance level validation;
+- **Cross-organizational access control**, in which policy decisions depend on externally issued assertions about entities or systems;
+- **Cloud security and governance**, where cloud providers or consumers need to publish or verify compliance with community-defined standards;
+- **Supply chain assurance**, where verifiable trust artifacts must travel with components or vendors;
+- **Interoperability across sectors**, allowing systems governed by different standards and different communities to identify and satisfy each other's policy requirements.
+
+Because the trustmark framework supports modular policy components, standardized formats, and decentralized governance, it offers a path toward **interoperability at the policy level** — not just the technical level. Communities and organizations can reuse trustmark definitions, adopt published trust interoperability profiles, and develop ecosystem-specific governance rules without needing to rebuild foundational trust infrastructure.
+
+In short, any digital ecosystem that relies on formal, repeatable, and scalable trust decisions can benefit from adopting the trustmark framework — whether it involves public safety, healthcare, finance, education, critical infrastructure, or emerging sectors.
+
 ### Trustmark Framework Basic Concepts
 
 At a high level, the trustmark framework aims to make IS&S and Federated ICAM trust criteria _transparent_ and _explicit_, so that all parties to a trusted information sharing transaction can understand exactly what criteria must be satisfied for trust and interoperability to exist, as well as what assessment steps must be completed — through either a self-assessment process or a more rigorous third-party assessment — to demonstrate satisfaction of those requirements. The framework also embraces and encourages _componentization_ and _modularity_ around trust requirements, to promote _reusability_ of assessment results and therefore reduce costs. Finally, the trustmark framework leverages _machine-readability_ of artifacts to promote automation and scalability.
