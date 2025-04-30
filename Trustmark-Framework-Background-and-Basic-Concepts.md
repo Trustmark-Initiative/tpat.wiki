@@ -4,7 +4,7 @@
 
 The [_Georgia Tech Research Institute (GTRI)_](https://gtri.gatech.edu/) began developing the _trustmark framework_ in 2013 under an NSTIC pilot grant from the [National Institute for Standards and Technology (NIST)](https://www.nist.gov/). In the years since then, we have made substantial progress in developing the framework and conducting demonstrations and pilot projects with it. This page describes the basic motivation for the trustmark framework and also introduces its basic concepts.
 
-### Motivation for the Trustmark Framework
+### Original Motivation for the Trustmark Framework
 
 _Information Sharing & Safeguarding (IS&S)_ is widely recognized as a fundamental need of the public safety (PS) community. The community’s IS&S requirements are substantial and increasing, as the community works to respond effectively to a wide range of challenging, multi-agency events: opioid overdoses, school shooting incidents, large-scale natural disasters, etc. _Federated Identity, Credential, and Access Management (Federated ICAM)_ is widely recognized as a critical capability that can help to enable PS IS&S across agency and jurisdictional boundaries, down to the level of sharing information with individual users in accordance with appropriate access control rules.
 
