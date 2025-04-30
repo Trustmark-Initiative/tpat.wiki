@@ -65,7 +65,7 @@ The following columns are required within the `TIPs` tab in your Excel workbook.
 - `TIP Name`: Contains the name of the TIP.
 - `TIP Version`: Contains the version of the TIP.
 - `TIP Description`: Contains a description of the TIP.
-- `Trust Expression`: Contains a Boolean expression that can be used to compute whether an entity satisfies this TIP based on its possession of specific trustmarks issued under referenced trustmark definitions (TDs) and/or based on its satisfaction of other TIPs that are referenced by this TIP.
+- `Trust Expression`: Contains a Boolean expression that can be used to compute whether an entity satisfies this TIP based on its possession of specific trustmarks issued under referenced TDs and/or based on its satisfaction of other TIPs that are referenced by this TIP.
 
 For a complete list of all supported columns in the `TIPs` tab, as well as much more detailed TIP authoring guidance and examples, refer to the [TPAT Authoring Guidance](https://github.com/Trustmark-Initiative/tpat/wiki/resources/tpat-authoring-guidance.xlsx) and look at the `TIPs Help` tab and the `TIPs` tab.
 
@@ -73,7 +73,7 @@ For a complete list of all supported columns in the `TIPs` tab, as well as much 
 
 ## Authoring Terms
 
-The `Terms` tab provides basic reference information for authors of terms that will be included in trustmark definitions (TDs) and/or trust interoperability profiles (TIPs). You can include terms in TDs and/or TIPs by including their term names in the `Terms Include` column or by excluding thee term names from the `Terms Exclude` column on the `TDs` and `TIPs` tabs. See the `TDs Help` and `TIPs Help` tabs for more information.
+The `Terms` tab provides basic reference information for authors of terms that will be included in TDs and/or TIPs. You can include terms in TDs and/or TIPs by including their term names in the `Terms Include` column or by excluding thee term names from the `Terms Exclude` column on the `TDs` and `TIPs` tabs. See the `TDs Help` and `TIPs Help` tabs for more information.
 
 When authoring terms, keep the following requirements and guidelines in mind:
 
