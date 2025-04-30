@@ -1,8 +1,13 @@
+
 > This page is part of the [TPAT User Guide](https://github.com/Trustmark-Initiative/tpat/wiki).
 
 ***
 
-The [_Trust Policy Authoring Tool_](https://github.com/Trustmark-Initiative/tpat) (TPAT) is an open source software tool for developing, publishing, and managing information sharing _trust policy_ requirements using the _trustmark framework_. If you are the author of an information sharing trust policy, the TPAT can handle the tedious task of turning your trust policy content into _trustmark definitions (TDs)_ and _trust interoperability profiles (TIPs)_ that conform to the [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/). This page provides a high-level overview of the process that you will follow when authoring an information sharing trust policy.
+The [_Trust Policy Authoring Tool_](https://github.com/Trustmark-Initiative/tpat) (TPAT) is an open source software tool for developing, publishing, and managing information sharing _trust policy_ requirements using the _trustmark framework_. If you are the author of an information sharing trust policy, the TPAT can handle the tedious task of turning your trust policy content into _trustmark definitions (TDs)_ and _trust interoperability profiles (TIPs)_ that conform to the [_Trustmark Framework Technical Specification_ (TFTS)](https://trustmarkinitiative.org/specifications/trustmark-framework/).
+
+⚠️ **Note:** The TPAT does not prescribe how trust policies are created, reviewed, or ratified. It is a technical publishing tool — not a governance engine.
+
+This page provides a high-level overview of the process that you will follow when authoring an information sharing trust policy.
 
 ## Useful Analogies: TPAT as a Trust Policy Compiler and Web Server
 
@@ -12,7 +17,7 @@ You can think of the TPAT as playing two roles in the trust policy authoring pro
 
 ### TPAT as a Compiler for Trust Policies
 
-When you develop a software application, you write _source code_. When your code is ready to be compiled, the compiler will process it, checking it for syntax errors and other problems. If no errors are found, the compiler will generate an executable program that you can run on your computer. In many cases, the compiler will also link your program to existing libraries that perform various functions. The executable object is _machine-readable_, i.e., it conforms to a _data standard_ that allows it to be processed and interpreted reliably on a specific computer archiecture or within a specific runtime environment.
+When you develop a software application, you write _source code_. When your code is ready to be compiled, the compiler will process it, checking it for syntax errors and other problems. If no errors are found, the compiler will generate a machine-readable artifact that you can run on your computer. In many cases, the compiler will also link your program to existing libraries that perform various functions. The resulting object conforms to a _data standard_ that allows it to be processed and interpreted reliably on a specific computer architecture or within a specific runtime environment.
 
 A software developer typically compiles the source code of an application many times during the development process, testing and improving the quality of the code in an iterative fashion. A compiler plays a critical role in the software development process, but _there are many things that a compiler cannot do_ for a software developer. For example, a compiler cannot tell the developer how an application should behave, or what features it should have. A compiler also cannot detect many types of semantic errors in an application. These creative tasks are beyond the scope of a compiler. They constitute the _art_ of software development.
 
@@ -24,13 +29,11 @@ After your trust policy has been compiled into the trustmark framework's standar
 
 ## The Trust Policy Authoring Process: a High-Level Overview
 
-Now that you have a better idea of how the TPAT fits into the trust policy authoring process, let's discuss this process.
-
-If you want to develop an information sharing trust policy and publish it using the trustmark framework, you need to follow these basic steps.
+The process of authoring and publishing a trust policy with the TPAT can be broken down into four main steps:
 
 ### Step 1: Identify the Use Cases
 
-What information sharing use cases must your trust policy cover? For example, in the public safety community, you may need to support use cases such as the following:
+What information sharing use cases must your trust policy cover? For example, in the public safety community, you may need to support use cases such as these:
 
 - _Access to Criminal Justice Records on ``Named System`` by a Sworn Law Enforcement Officer from an Agency in ``Named State``_
 - _Access to ``Named Chat Channel`` on ``Named Chat Application`` by a First Responder_
@@ -43,7 +46,7 @@ What information sharing use cases must your trust policy cover? For example, in
 
 ### Step 2: Identify the Policy Requirements and Sources for Each Use Case
 
-For each information sharing use case that you identified in the previous step, determine what policy requirements are applicable to it.  As a general rule, you should consider requirements in the following areas:
+For each information sharing use case that you identified in the previous step, determine what policy requirements are applicable to it. As a general rule, you should consider requirements in the following areas:
 
 - _Organizational Legitimacy and Purpose_: type of agency, location of agency, etc.
 - _Cybersecurity Controls_: confidentiality, integrity, availability, etc.
@@ -64,12 +67,14 @@ One of the cornerstone characteristics of the trustmark framework is that it pro
 
 For now, you should become familiar with existing trustmark framework trust policy content that you may be able to reuse in your trust policy. There are several resources online where you can find this content, including the following:
 
-- [_Trustmark Initiative Policy Content Library_](https://artifacts.trustmarkinitiative.org/lib/) – This is the most comprehensive library of trustmark framework trust policy content available today. It contains thousands of TDs and TIPs, and it includes requirements from a large number of well-known trust policy sources. For a complete list of policy sources that are represented in this library, please see [this page](https://trustmarkinitiative.org/policy-and-technical-sources/).
+- [_Trustmark Initiative Policy Content Library_](https://artifacts.trustmarkinitiative.org/lib/) – Currently the most comprehensive library of trustmark framework trust policy content. It contains thousands of TDs and TIPs, and it includes requirements from a large number of well-known trust policy sources. For a complete list of policy sources represented in this library, please see [this page](https://trustmarkinitiative.org/policy-and-technical-sources/).
 - [_NIEF Library of Federated ICAM and Trusted Information Sharing Policy Artifacts_](https://trustmark.nief.org/tpat/) – This library contains TDs and TIPs developed by the [National Identity Exchange Federation (NIEF)](https://info.nief.org) for the benefit of the public safety community. It contains recommended trust policy profiles for various public safety information sharing use cases.
 
 ### Step 4: Develop Your Trust Policy Using a TPAT Authoring Template
 
-If you have completed all of the prior steps on this page, then you are ready to begin writing your policy in the "source code" format that the TPAT can understand and process. That topic is covered on the next page of this user guide. Use the link below when you are ready to go there.
+If you have completed all of the prior steps on this page, then you are ready to begin writing your policy in the "source code" format that the TPAT can understand and process. This includes defining trustmarks (via TDs), assembling them into profiles (via TIPs), and optionally including reusable glossary terms for clarity.
+
+That topic is covered on the next page of this user guide. Use the link below when you are ready to go there.
 
 ***
 
